@@ -1,0 +1,20 @@
+{
+  "name": "test-webkit",
+  "version": "1.0.0",
+  "description": "Playwright WebKit tests for localhost",
+  "main": "test.webkit.ts",
+  "type": "module",
+  "scripts": {
+    "test": "tsx test.webkit.ts",
+    "dev": "tsx watch test.webkit.ts"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "playwright": "^1.40.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.0"
+  }
+}
